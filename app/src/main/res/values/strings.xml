@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ItungIn</string>
+    <string name="app_subtitle">Kalkulator &amp; Pencatat Patungan</string>
+
+    <!-- MainActivity -->
+    <string name="title_main">Buat Patungan Baru</string>
+    <string name="hint_judul">Judul kegiatan (mis. Nongkrong Kopi)</string>
+    <string name="hint_total_tagihan">Total tagihan (Rp)</string>
+    <string name="hint_nama_peserta">Tambah nama peserta</string>
+    <string name="btn_tambah">Tambah</string>
+    <string name="label_daftar_peserta">Daftar Peserta</string>
+    <string name="hint_belum_ada_peserta">Belum ada peserta ditambahkan.</string>
+    <string name="label_hasil_per_orang">Patungan per orang</string>
+    <string name="default_rupiah">Rp0</string>
+    <string name="note_pembulatan">Nominal dibulatkan ke atas ke kelipatan Rp100 terdekat agar tidak kurang saat menagih.</string>
+    <string name="btn_hitung">Hitung</string>
+    <string name="btn_simpan">Simpan</string>
+    <string name="btn_lihat_riwayat">Lihat Riwayat</string>
+
+    <!-- HistoryActivity -->
+    <string name="title_history">Riwayat Patungan</string>
+    <string name="empty_history">Belum ada riwayat patungan. Silakan buat tagihan baru terlebih dahulu.</string>
+    <string name="btn_kembali">Kembali</string>
+
+    <!-- DetailBillActivity -->
+    <string name="title_detail">Detail Patungan</string>
+    <string name="label_total_tagihan">Total Tagihan</string>
+    <string name="label_jumlah_orang">Jumlah Orang</string>
+    <string name="label_per_orang">Hasil per Orang</string>
+    <string name="label_status_peserta">Status Pembayaran Peserta</string>
+    <string name="hint_centang_peserta">Centang nama peserta yang sudah membayar</string>
+    <string name="btn_ingatkan">Ingatkan Belum Bayar</string>
+    <string name="btn_hapus_riwayat">Hapus Riwayat</string>
+
+    <!-- Errors & Messages -->
+    <string name="err_judul_kosong">Judul kegiatan tidak boleh kosong</string>
+    <string name="err_total_tidak_valid">Masukkan nominal tagihan bulat lebih dari 0</string>
+    <string name="err_nama_kosong">Nama peserta tidak boleh kosong</string>
+    <string name="err_peserta_kosong">Tambahkan minimal 1 nama peserta</string>
+    <string name="msg_patungan_tersimpan">Patungan berhasil disimpan ke riwayat</string>
+    <string name="msg_tagihan_dihapus">Riwayat patungan berhasil dihapus</string>
+    <string name="msg_tagihan_tidak_ditemukan">Data tagihan tidak ditemukan</string>
+    <string name="msg_izin_notifikasi_ditolak">Izin notifikasi ditolak. Status bayar tetap bisa dipantau lewat daftar centang.</string>
+    <string name="msg_notifikasi_terkirim">Pengingat pembayaran dikirim</string>
+    <string name="msg_semua_lunas">Semua peserta sudah membayar lunas!</string>
+
+    <!-- Dialog -->
+    <string name="dialog_hapus_title">Hapus Riwayat?</string>
+    <string name="dialog_hapus_message">Tagihan ini beserta seluruh daftar pesertanya akan dihapus permanen.</string>
+    <string name="dialog_hapus_ya">Hapus</string>
+    <string name="dialog_batal">Batal</string>
+
+    <!-- Notification -->
+    <string name="notif_channel_id">itungin_pengingat_bayar</string>
+    <string name="notif_channel_name">Pengingat Patungan</string>
+    <string name="notif_channel_desc">Notifikasi pengingat peserta yang belum membayar patungan</string>
+    <string name="notif_title">Pengingat Patungan</string>
+</resources>
