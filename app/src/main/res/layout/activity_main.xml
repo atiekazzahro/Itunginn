@@ -7,22 +7,22 @@
     android:fitsSystemWindows="true"
     android:orientation="vertical">
 
-    <!-- Header -->
+    <!-- Header Krem Bersih -->
     <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:background="@color/brand_primary"
+        android:background="@color/surface_background"
         android:orientation="vertical"
         android:paddingHorizontal="20dp"
-        android:paddingTop="18dp"
-        android:paddingBottom="20dp">
+        android:paddingTop="14dp"
+        android:paddingBottom="12dp">
 
         <TextView
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:text="@string/app_name"
-            android:textColor="@color/white"
-            android:textSize="24sp"
+            android:textColor="@color/brand_primary"
+            android:textSize="22sp"
             android:textStyle="bold" />
 
         <TextView
@@ -30,9 +30,14 @@
             android:layout_height="wrap_content"
             android:layout_marginTop="2dp"
             android:text="@string/app_subtitle"
-            android:textColor="#CCFBF1"
+            android:textColor="@color/text_secondary"
             android:textSize="13sp" />
     </LinearLayout>
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="@color/stroke_subtle" />
 
     <ScrollView
         android:layout_width="match_parent"
@@ -51,10 +56,10 @@
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 app:cardBackgroundColor="@color/surface_card"
-                app:cardCornerRadius="16dp"
-                app:cardElevation="2dp"
+                app:cardCornerRadius="12dp"
+                app:cardElevation="0dp"
                 app:strokeColor="@color/stroke_subtle"
-                app:strokeWidth="0.5dp">
+                app:strokeWidth="1dp">
 
                 <LinearLayout
                     android:layout_width="match_parent"
@@ -76,7 +81,14 @@
                         android:layout_width="match_parent"
                         android:layout_height="wrap_content"
                         android:layout_marginTop="14dp"
-                        android:hint="@string/hint_judul">
+                        android:hint="@string/hint_judul"
+                        android:textColorHint="@color/text_secondary"
+                        app:boxCornerRadiusBottomEnd="12dp"
+                        app:boxCornerRadiusBottomStart="12dp"
+                        app:boxCornerRadiusTopEnd="12dp"
+                        app:boxCornerRadiusTopStart="12dp"
+                        app:boxStrokeColor="@color/brand_primary"
+                        app:hintTextColor="@color/brand_primary">
 
                         <com.google.android.material.textfield.TextInputEditText
                             android:id="@+id/etJudul"
@@ -84,7 +96,9 @@
                             android:layout_height="wrap_content"
                             android:imeOptions="actionNext"
                             android:inputType="textCapWords"
-                            android:maxLines="1" />
+                            android:maxLines="1"
+                            android:textColor="@color/text_primary"
+                            android:textColorHint="@color/text_secondary" />
                     </com.google.android.material.textfield.TextInputLayout>
 
                     <com.google.android.material.textfield.TextInputLayout
@@ -94,7 +108,15 @@
                         android:layout_height="wrap_content"
                         android:layout_marginTop="12dp"
                         android:hint="@string/hint_total_tagihan"
-                        app:prefixText="Rp ">
+                        android:textColorHint="@color/text_secondary"
+                        app:boxCornerRadiusBottomEnd="12dp"
+                        app:boxCornerRadiusBottomStart="12dp"
+                        app:boxCornerRadiusTopEnd="12dp"
+                        app:boxCornerRadiusTopStart="12dp"
+                        app:boxStrokeColor="@color/brand_primary"
+                        app:hintTextColor="@color/brand_primary"
+                        app:prefixText="Rp "
+                        app:prefixTextColor="@color/brand_primary">
 
                         <com.google.android.material.textfield.TextInputEditText
                             android:id="@+id/etTotalTagihan"
@@ -102,7 +124,9 @@
                             android:layout_height="wrap_content"
                             android:imeOptions="actionNext"
                             android:inputType="number"
-                            android:maxLines="1" />
+                            android:maxLines="1"
+                            android:textColor="@color/text_primary"
+                            android:textColorHint="@color/text_secondary" />
                     </com.google.android.material.textfield.TextInputLayout>
 
                     <!-- Input Tambah Peserta -->
@@ -119,7 +143,14 @@
                             android:layout_width="0dp"
                             android:layout_height="wrap_content"
                             android:layout_weight="1"
-                            android:hint="@string/hint_nama_peserta">
+                            android:hint="@string/hint_nama_peserta"
+                            android:textColorHint="@color/text_secondary"
+                            app:boxCornerRadiusBottomEnd="12dp"
+                            app:boxCornerRadiusBottomStart="12dp"
+                            app:boxCornerRadiusTopEnd="12dp"
+                            app:boxCornerRadiusTopStart="12dp"
+                            app:boxStrokeColor="@color/brand_primary"
+                            app:hintTextColor="@color/brand_primary">
 
                             <com.google.android.material.textfield.TextInputEditText
                                 android:id="@+id/etNamaPeserta"
@@ -127,7 +158,9 @@
                                 android:layout_height="wrap_content"
                                 android:imeOptions="actionDone"
                                 android:inputType="textPersonName|textCapWords"
-                                android:maxLines="1" />
+                                android:maxLines="1"
+                                android:textColor="@color/text_primary"
+                                android:textColorHint="@color/text_secondary" />
                         </com.google.android.material.textfield.TextInputLayout>
 
                         <com.google.android.material.button.MaterialButton
@@ -137,7 +170,10 @@
                             android:layout_marginStart="8dp"
                             android:layout_marginTop="4dp"
                             android:text="@string/btn_tambah"
-                            app:cornerRadius="12dp" />
+                            android:textAllCaps="false"
+                            android:textColor="@color/white"
+                            app:backgroundTint="@color/brand_primary"
+                            app:cornerRadius="28dp" />
                     </LinearLayout>
 
                     <!-- Daftar Peserta Sementara -->
@@ -224,7 +260,7 @@
                     android:visibility="gone" />
             </LinearLayout>
 
-            <!-- Tombol Hitung & Simpan -->
+            <!-- Tombol Hitung & Simpan (Pil Bulat ItungIn) -->
             <LinearLayout
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
@@ -233,35 +269,39 @@
 
                 <com.google.android.material.button.MaterialButton
                     android:id="@+id/btnHitung"
-                    style="@style/Widget.Material3.Button.OutlinedButton"
                     android:layout_width="0dp"
-                    android:layout_height="52dp"
+                    android:layout_height="48dp"
                     android:layout_marginEnd="6dp"
                     android:layout_weight="1"
                     android:text="@string/btn_hitung"
-                    app:cornerRadius="12dp"
-                    app:strokeColor="@color/brand_primary" />
+                    android:textAllCaps="false"
+                    android:textColor="@color/text_primary"
+                    app:backgroundTint="#E6D9C6"
+                    app:cornerRadius="24dp" />
 
                 <com.google.android.material.button.MaterialButton
                     android:id="@+id/btnSimpan"
                     android:layout_width="0dp"
-                    android:layout_height="52dp"
+                    android:layout_height="48dp"
                     android:layout_marginStart="6dp"
                     android:layout_weight="1"
                     android:text="@string/btn_simpan"
-                    app:cornerRadius="12dp" />
+                    android:textAllCaps="false"
+                    android:textColor="@color/white"
+                    app:backgroundTint="@color/brand_primary"
+                    app:cornerRadius="24dp" />
             </LinearLayout>
 
             <com.google.android.material.button.MaterialButton
                 android:id="@+id/btnLihatRiwayat"
-                style="@style/Widget.Material3.Button.TonalButton"
                 android:layout_width="match_parent"
-                android:layout_height="52dp"
+                android:layout_height="48dp"
                 android:layout_marginTop="10dp"
                 android:text="@string/btn_lihat_riwayat"
-                app:backgroundTint="@color/brand_primary_light"
-                app:cornerRadius="12dp"
-                android:textColor="@color/brand_primary_dark" />
+                android:textAllCaps="false"
+                android:textColor="@color/text_primary"
+                app:backgroundTint="#E6D9C6"
+                app:cornerRadius="24dp" />
 
         </LinearLayout>
     </ScrollView>

@@ -8,21 +8,22 @@
     android:fitsSystemWindows="true"
     android:orientation="vertical">
 
-    <!-- Header -->
+    <!-- Header Krem Bersih -->
     <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:background="@color/brand_primary"
+        android:background="@color/surface_background"
         android:orientation="vertical"
         android:paddingHorizontal="20dp"
-        android:paddingVertical="18dp">
+        android:paddingTop="14dp"
+        android:paddingBottom="12dp">
 
         <TextView
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:text="@string/title_history"
-            android:textColor="@color/white"
-            android:textSize="22sp"
+            android:textColor="@color/text_primary"
+            android:textSize="20sp"
             android:textStyle="bold" />
 
         <TextView
@@ -30,22 +31,26 @@
             android:layout_height="wrap_content"
             android:layout_marginTop="2dp"
             android:text="Ketuk salah satu tagihan untuk melihat status bayar"
-            android:textColor="#CCFBF1"
+            android:textColor="@color/text_secondary"
             android:textSize="13sp" />
     </LinearLayout>
 
-    <!-- Konten Daftar / Empty State -->
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="@color/stroke_subtle" />
+
+    <!-- Daftar Riwayat -->
     <FrameLayout
         android:layout_width="match_parent"
         android:layout_height="0dp"
-        android:layout_weight="1">
+        android:layout_weight="1"
+        android:padding="16dp">
 
         <androidx.recyclerview.widget.RecyclerView
             android:id="@+id/rvRiwayat"
             android:layout_width="match_parent"
             android:layout_height="match_parent"
-            android:clipToPadding="false"
-            android:padding="16dp"
             tools:listitem="@layout/item_bill" />
 
         <TextView
@@ -54,29 +59,30 @@
             android:layout_height="wrap_content"
             android:layout_gravity="center"
             android:gravity="center"
-            android:paddingHorizontal="32dp"
+            android:padding="24dp"
             android:text="@string/empty_history"
             android:textColor="@color/text_secondary"
             android:textSize="15sp"
             android:visibility="gone" />
     </FrameLayout>
 
-    <!-- Tombol Kembali -->
+    <!-- Tombol Kembali (Pil Bulat ItungIn) -->
     <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:background="@color/surface_card"
-        android:elevation="4dp"
+        android:elevation="0dp"
         android:padding="16dp">
 
         <com.google.android.material.button.MaterialButton
             android:id="@+id/btnKembali"
-            style="@style/Widget.Material3.Button.OutlinedButton"
             android:layout_width="match_parent"
-            android:layout_height="52dp"
+            android:layout_height="48dp"
             android:text="@string/btn_kembali"
-            app:cornerRadius="12dp"
-            app:strokeColor="@color/brand_primary" />
+            android:textAllCaps="false"
+            android:textColor="@color/text_primary"
+            app:backgroundTint="#E6D9C6"
+            app:cornerRadius="24dp" />
     </LinearLayout>
 
 </LinearLayout>
