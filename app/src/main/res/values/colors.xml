@@ -15,10 +15,10 @@
     <color name="text_muted">#82746A</color>
 
     <color name="badge_pending_bg">#FCECD4</color>
-    <color name="badge_pending_text">#855312</color>
+    <color name="badge_pending_text">#4E2A04</color>
 
     <color name="badge_done_bg">#E2EEDC</color>
-    <color name="badge_done_text">#55754C</color>
+    <color name="badge_done_text">#2B4C27</color>
 
     <color name="danger">#93000A</color>
     <color name="danger_bg">#FFDAD6</color>
